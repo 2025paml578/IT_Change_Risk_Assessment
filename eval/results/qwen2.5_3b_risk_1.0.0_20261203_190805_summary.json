@@ -1,0 +1,50 @@
+{
+  "model": "qwen2.5:3b",
+  "risk_prompt_version": "1.0.0",
+  "metrics_by_prompt": [
+    {
+      "prompt_id": "change_information_extractor",
+      "total_cases": 1,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 1.0,
+      "schema_validity_after_repair": 1.0,
+      "repair_attempt_rate": 0.0,
+      "latency_p50_ms": 12269.749,
+      "latency_p95_ms": 12269.749,
+      "latency_mean_ms": 12269.749,
+      "input_tokens_total": 2137,
+      "output_tokens_total": 154,
+      "input_tokens_mean": 2137,
+      "output_tokens_mean": 154
+    },
+    {
+      "prompt_id": "change_risk_classifier",
+      "total_cases": 1,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 0.0,
+      "schema_validity_after_repair": 0.0,
+      "repair_attempt_rate": 1.0,
+      "latency_p50_ms": null,
+      "latency_p95_ms": null,
+      "latency_mean_ms": null,
+      "input_tokens_total": 0,
+      "output_tokens_total": 0,
+      "input_tokens_mean": 0,
+      "output_tokens_mean": 0
+    }
+  ],
+  "overall_metrics": {
+    "total_cases": 2,
+    "task_accuracy": 0.0,
+    "schema_validity_first_pass": 0.5,
+    "schema_validity_after_repair": 0.5,
+    "repair_attempt_rate": 0.5,
+    "latency_p50_ms": 12269.749,
+    "latency_p95_ms": 12269.749,
+    "latency_mean_ms": 12269.749,
+    "input_tokens_total": 2137,
+    "output_tokens_total": 154,
+    "input_tokens_mean": 1068.5,
+    "output_tokens_mean": 77
+  }
+}

@@ -1,0 +1,38 @@
+case_id,model,prompt_id,prompt_version,category,schema_valid_first_pass,schema_valid_after_repair,repair_attempted,task_correct,latency_ms,input_tokens,output_tokens,error
+TC01,deepseek-r1:1.5b,change_information_extractor,1.0.0,normal,False,False,True,False,,0,0,"12 validation errors for ChangeExtractionOutput
+extracted_change
+  Field required [type=missing, input_value={'change_title': 'Routine...issing_information': []}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+extraction_confidence
+  Field required [type=missing, input_value={'change_title': 'Routine...issing_information': []}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+extraction_notes
+  Field required [type=missing, input_value={'change_title': 'Routine...issing_information': []}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+change_title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Routine Security Patch', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+change_type
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Software', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+affected_system
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Internal Development Server', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+environment
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Development', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+business_impact
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Internal Development Users', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+requires_downtime
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+rollback_plan_available
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+testing_completed
+  Extra inputs are not permitted [type=extra_forbidden, input_value=True, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+missing_information
+  Extra inputs are not permitted [type=extra_forbidden, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"

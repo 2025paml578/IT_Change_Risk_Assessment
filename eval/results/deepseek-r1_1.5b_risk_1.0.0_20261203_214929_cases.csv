@@ -1,0 +1,14 @@
+case_id,model,prompt_id,prompt_version,category,schema_valid_first_pass,schema_valid_after_repair,repair_attempted,task_correct,latency_ms,input_tokens,output_tokens,error
+TC01,deepseek-r1:1.5b,change_information_extractor,1.0.0,normal,False,False,True,False,,0,0,"4 validation errors for ChangeExtractionOutput
+extracted_change
+  Field required [type=missing, input_value={'ChangeDetails': {'chang...tallation, 2026-12-12'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+extraction_confidence
+  Field required [type=missing, input_value={'ChangeDetails': {'chang...tallation, 2026-12-12'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+extraction_notes
+  Field required [type=missing, input_value={'ChangeDetails': {'chang...tallation, 2026-12-12'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ChangeDetails
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'change_title': 'Routine...stallation, 2026-12-12'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"

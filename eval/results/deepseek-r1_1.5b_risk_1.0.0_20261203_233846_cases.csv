@@ -1,0 +1,9 @@
+case_id,model,prompt_id,prompt_version,category,schema_valid_first_pass,schema_valid_after_repair,repair_attempted,model_repair_attempted,repair_method,task_correct,latency_ms,input_tokens,output_tokens,error
+TC01,deepseek-r1:1.5b,change_information_extractor,1.0.0,normal,True,True,False,False,first_pass,False,20280.013,2586,578,
+TC01,deepseek-r1:1.5b,change_risk_classifier,1.0.0,normal,False,False,True,True,failed,False,32666.822,3237,1182,
+TC02,deepseek-r1:1.5b,change_information_extractor,1.0.0,normal,True,True,False,False,first_pass,False,12865.942,2569,467,
+TC02,deepseek-r1:1.5b,change_risk_classifier,1.0.0,normal,False,False,True,True,failed,False,27707.762,3559,999,
+TC03,deepseek-r1:1.5b,change_information_extractor,1.0.0,normal,True,True,False,False,first_pass,False,13710.299,2553,500,
+TC03,deepseek-r1:1.5b,change_risk_classifier,1.0.0,normal,False,True,True,False,deterministic_normalization,False,15364.085,2046,591,
+TC03,deepseek-r1:1.5b,change_policy_validator,1.0.0,normal,True,True,False,False,first_pass,False,20166.115,2931,622,
+TC03,deepseek-r1:1.5b,approval_recommendation_generator,1.0.0,normal,False,False,True,True,failed,False,27047.653,3975,828,

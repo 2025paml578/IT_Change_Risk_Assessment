@@ -1,0 +1,3 @@
+case_id,model,prompt_id,prompt_version,category,schema_valid_first_pass,schema_valid_after_repair,repair_attempted,model_repair_attempted,repair_method,task_correct,latency_ms,input_tokens,output_tokens,error
+TC01,deepseek-r1:1.5b,change_information_extractor,1.0.0,normal,False,True,True,False,deterministic_normalization,False,16645.722,2133,697,
+TC01,deepseek-r1:1.5b,change_risk_classifier,1.0.0,normal,False,False,True,True,failed,False,35435.37,3445,1272,

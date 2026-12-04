@@ -1,0 +1,22 @@
+provider: Ollama
+hardware:
+  device: Apple MacBook Air
+  architecture: Apple Silicon
+  unified_memory_gb: 16
+models:
+  qwen2.5:3b:
+    family: Qwen
+    provider: Ollama
+    quantization: Ollama-managed; verify with ollama show
+  deepseek-r1:1.5b:
+    family: DeepSeek
+    provider: Ollama
+    quantization: Ollama-managed; verify with ollama show
+    notes: DeepSeek-R1 distilled model based on Qwen
+  gpt-oss:20b:
+    family: OpenAI gpt-oss
+    provider: Ollama
+    quantization: Ollama-managed; verify with ollama show
+evaluation_defaults:
+  temperature: 0
+  seed: 42

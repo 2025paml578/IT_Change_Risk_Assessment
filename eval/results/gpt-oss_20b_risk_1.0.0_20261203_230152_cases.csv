@@ -1,0 +1,4 @@
+case_id,model,prompt_id,prompt_version,category,schema_valid_first_pass,schema_valid_after_repair,repair_attempted,model_repair_attempted,repair_method,task_correct,latency_ms,input_tokens,output_tokens,error
+TC01,gpt-oss:20b,change_information_extractor,1.0.0,normal,True,True,False,False,first_pass,False,176280.844,2165,1222,
+TC01,gpt-oss:20b,change_risk_classifier,1.0.0,normal,True,True,False,False,first_pass,True,61513.444,2104,486,
+TC01,gpt-oss:20b,change_policy_validator,1.0.0,normal,False,False,True,True,failed,False,268155.522,3863,2195,

@@ -1,0 +1,65 @@
+{
+  "model": "deepseek-r1:1.5b",
+  "risk_prompt_version": "1.0.0",
+  "metrics_by_prompt": [
+    {
+      "prompt_id": "change_information_extractor",
+      "total_cases": 1,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 0.0,
+      "schema_validity_after_repair": 1.0,
+      "repair_attempt_rate": 1.0,
+      "latency_p50_ms": 21790.81,
+      "latency_p95_ms": 21790.81,
+      "latency_mean_ms": 21790.81,
+      "input_tokens_total": 2133,
+      "output_tokens_total": 697,
+      "input_tokens_mean": 2133,
+      "output_tokens_mean": 697
+    },
+    {
+      "prompt_id": "change_policy_validator",
+      "total_cases": 1,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 0.0,
+      "schema_validity_after_repair": 0.0,
+      "repair_attempt_rate": 1.0,
+      "latency_p50_ms": 31562.582,
+      "latency_p95_ms": 31562.582,
+      "latency_mean_ms": 31562.582,
+      "input_tokens_total": 3285,
+      "output_tokens_total": 1127,
+      "input_tokens_mean": 3285,
+      "output_tokens_mean": 1127
+    },
+    {
+      "prompt_id": "change_risk_classifier",
+      "total_cases": 1,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 0.0,
+      "schema_validity_after_repair": 1.0,
+      "repair_attempt_rate": 1.0,
+      "latency_p50_ms": 18649.963,
+      "latency_p95_ms": 18649.963,
+      "latency_mean_ms": 18649.963,
+      "input_tokens_total": 2040,
+      "output_tokens_total": 665,
+      "input_tokens_mean": 2040,
+      "output_tokens_mean": 665
+    }
+  ],
+  "overall_metrics": {
+    "total_cases": 3,
+    "task_accuracy": 0.0,
+    "schema_validity_first_pass": 0.0,
+    "schema_validity_after_repair": 0.6667,
+    "repair_attempt_rate": 1.0,
+    "latency_p50_ms": 21790.81,
+    "latency_p95_ms": 30585.405,
+    "latency_mean_ms": 24001.118,
+    "input_tokens_total": 7458,
+    "output_tokens_total": 2489,
+    "input_tokens_mean": 2486,
+    "output_tokens_mean": 829.67
+  }
+}

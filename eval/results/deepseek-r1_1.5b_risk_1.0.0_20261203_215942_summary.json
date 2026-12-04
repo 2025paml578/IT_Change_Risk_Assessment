@@ -1,0 +1,35 @@
+{
+  "model": "deepseek-r1:1.5b",
+  "risk_prompt_version": "1.0.0",
+  "metrics_by_prompt": [
+    {
+      "prompt_id": "change_information_extractor",
+      "total_cases": 1,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 0.0,
+      "schema_validity_after_repair": 0.0,
+      "repair_attempt_rate": 1.0,
+      "latency_p50_ms": 29884.303,
+      "latency_p95_ms": 29884.303,
+      "latency_mean_ms": 29884.303,
+      "input_tokens_total": 3806,
+      "output_tokens_total": 1232,
+      "input_tokens_mean": 3806,
+      "output_tokens_mean": 1232
+    }
+  ],
+  "overall_metrics": {
+    "total_cases": 1,
+    "task_accuracy": 0.0,
+    "schema_validity_first_pass": 0.0,
+    "schema_validity_after_repair": 0.0,
+    "repair_attempt_rate": 1.0,
+    "latency_p50_ms": 29884.303,
+    "latency_p95_ms": 29884.303,
+    "latency_mean_ms": 29884.303,
+    "input_tokens_total": 3806,
+    "output_tokens_total": 1232,
+    "input_tokens_mean": 3806,
+    "output_tokens_mean": 1232
+  }
+}

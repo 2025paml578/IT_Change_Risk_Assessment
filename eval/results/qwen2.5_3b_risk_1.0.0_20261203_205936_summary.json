@@ -1,0 +1,80 @@
+{
+  "model": "qwen2.5:3b",
+  "risk_prompt_version": "1.0.0",
+  "metrics_by_prompt": [
+    {
+      "prompt_id": "approval_recommendation_generator",
+      "total_cases": 1,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 1.0,
+      "schema_validity_after_repair": 1.0,
+      "repair_attempt_rate": 0.0,
+      "latency_p50_ms": 23110.38,
+      "latency_p95_ms": 23110.38,
+      "latency_mean_ms": 23110.38,
+      "input_tokens_total": 2773,
+      "output_tokens_total": 351,
+      "input_tokens_mean": 2773,
+      "output_tokens_mean": 351
+    },
+    {
+      "prompt_id": "change_information_extractor",
+      "total_cases": 2,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 1.0,
+      "schema_validity_after_repair": 1.0,
+      "repair_attempt_rate": 0.0,
+      "latency_p50_ms": 14428.61,
+      "latency_p95_ms": 16291.74,
+      "latency_mean_ms": 14428.61,
+      "input_tokens_total": 4299,
+      "output_tokens_total": 305,
+      "input_tokens_mean": 2149.5,
+      "output_tokens_mean": 152.5
+    },
+    {
+      "prompt_id": "change_policy_validator",
+      "total_cases": 2,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 0.5,
+      "schema_validity_after_repair": 0.5,
+      "repair_attempt_rate": 0.5,
+      "latency_p50_ms": 25821.041,
+      "latency_p95_ms": 25821.041,
+      "latency_mean_ms": 25821.041,
+      "input_tokens_total": 2584,
+      "output_tokens_total": 443,
+      "input_tokens_mean": 1292,
+      "output_tokens_mean": 221.5
+    },
+    {
+      "prompt_id": "change_risk_classifier",
+      "total_cases": 2,
+      "task_accuracy": 0.0,
+      "schema_validity_first_pass": 0.0,
+      "schema_validity_after_repair": 1.0,
+      "repair_attempt_rate": 1.0,
+      "latency_p50_ms": 25191.816,
+      "latency_p95_ms": 31172.241,
+      "latency_mean_ms": 25191.816,
+      "input_tokens_total": 5887,
+      "output_tokens_total": 896,
+      "input_tokens_mean": 2943.5,
+      "output_tokens_mean": 448
+    }
+  ],
+  "overall_metrics": {
+    "total_cases": 7,
+    "task_accuracy": 0.0,
+    "schema_validity_first_pass": 0.5714,
+    "schema_validity_after_repair": 0.8571,
+    "repair_attempt_rate": 0.4286,
+    "latency_p50_ms": 20828.64,
+    "latency_p95_ms": 30332.81,
+    "latency_mean_ms": 21362.046,
+    "input_tokens_total": 15543,
+    "output_tokens_total": 1995,
+    "input_tokens_mean": 2220.43,
+    "output_tokens_mean": 285
+  }
+}

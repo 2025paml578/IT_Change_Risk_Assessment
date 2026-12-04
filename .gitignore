@@ -1,0 +1,30 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+
+# Temporary and backup files
+*.backup
+*.bak
+*.before_*
+*.tmp
+
+# Environment secrets
+.env
+.env.*
+
+# Logs
+*.log
+data/golden_set_before_status_fix.jsonl

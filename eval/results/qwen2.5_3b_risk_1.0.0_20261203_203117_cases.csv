@@ -1,0 +1,11 @@
+case_id,model,prompt_id,prompt_version,category,schema_valid_first_pass,schema_valid_after_repair,repair_attempted,task_correct,latency_ms,input_tokens,output_tokens,error
+TC01,qwen2.5:3b,change_information_extractor,1.0.0,normal,True,True,False,False,16589.681,2158,154,
+TC01,qwen2.5:3b,change_risk_classifier,1.0.0,normal,False,True,True,False,31961.286,3007,578,
+TC01,qwen2.5:3b,change_policy_validator,1.0.0,normal,True,True,False,False,23493.549,2156,432,
+TC01,qwen2.5:3b,approval_recommendation_generator,1.0.0,normal,False,False,True,False,,0,0,"1 validation error for ApprovalRecommendationOutput
+  Value error, A policy-non-compliant change cannot receive an Approve recommendation. [type=value_error, input_value={'approval_status': 'Appr...change advisory board.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+TC02,qwen2.5:3b,change_information_extractor,1.0.0,normal,True,True,False,False,12878.627,2135,167,
+TC02,qwen2.5:3b,change_risk_classifier,1.0.0,normal,False,True,True,False,22255.114,2877,324,
+TC02,qwen2.5:3b,change_policy_validator,1.0.0,normal,True,True,False,False,20531.749,2026,423,
+TC02,qwen2.5:3b,approval_recommendation_generator,1.0.0,normal,True,True,False,False,19223.191,2623,328,
