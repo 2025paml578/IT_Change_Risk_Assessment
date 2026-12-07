@@ -173,9 +173,11 @@ The pipeline stops downstream processing when a stage does not produce a valid o
 
 Twenty synthetic golden cases were created and validated. Nine include edge or adversarial scenarios.
 
-The three model families were evaluated, but coverage is uneven. DeepSeek completed a 20-case extraction run; Qwen was tested on representative subsets; hosted gpt-oss evaluation progressed through 15 complete cases, with subsequent cases partially interrupted by GroqCloud daily token quota limits.
+The three model families were evaluated, although evaluation coverage was not identical. DeepSeek completed a 20-case extraction run; Qwen was tested on representative subsets; hosted gpt-oss evaluation progressed through 15 complete cases, with subsequent cases partially interrupted by GroqCloud daily token quota limits.
 
-The available results do not establish a definitive overall model winner. A balanced evaluation on identical cases is needed before drawing an overall model comparison.
+Among the models evaluated, GPT-oss 20B through GroqCloud demonstrated the most promising observed performance and is considered the preferred candidate for this prototype. Its results were encouraging particularly in structured risk classification and policy validation. Qwen 2.5 3B and DeepSeek-R1 1.5B provided useful baseline results but showed limitations in consistency across the end-to-end pipeline.
+
+This preference is a conclusion based on the observed experimental results, not a definitive statistical ranking: model coverage was uneven and GroqCloud quota limits prevented a complete balanced comparison across all 20 cases. A controlled evaluation using identical cases and prompt versions would be required to confirm the ranking.
 
 Schema validity does not guarantee business correctness. The prototype is not ready for autonomous production approval.
 
